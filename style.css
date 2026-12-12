@@ -1,0 +1,455 @@
+:root {
+    --primary: #F2B8C6;      /* Soft pink */
+    --secondary: #E5E5E5;    /* Light grey */
+    --background: #FFFDFD;   /* Almost white */
+    --accent: #D98FA5;       /* Dusty pink */
+    --text: #77717A;         /* Soft grey text */
+    --paper: #FFFFFF;        /* White scrapbook paper */
+}
+
+/* General styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff5fa;
+    color: #70536e;
+    font-family: 'Quicksand', sans-serif;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #d18fbd;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+button {
+    background: #e8b9d9;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 10px;
+}
+
+button:hover {
+    background: #d18fbd;
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Welcome Screen */
+
+.welcome {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: linear-gradient(
+        135deg,
+        #fff0f7,
+        #f2e6ff,
+        #fff8e8
+    );
+}
+
+.welcome-card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 30px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 10px 30px #e9cde8;
+    border: 2px dashed #e8b9d9;
+}
+
+.welcome-card h1 {
+    font-family: 'Pacifico', cursive;
+    margin: 15px 0;
+}
+
+.welcome-card h2 {
+    color: #c89be8;
+}
+
+.small-text {
+    font-size: 0.85rem;
+    color: #c69bc5;
+    margin-bottom: 15px;
+}
+
+/* Main Sections */
+
+section:not(.welcome) {
+    padding: 60px 20px;
+}
+
+.intro {
+    background: #fff5fa;
+}
+
+.subtitle {
+    max-width: 600px;
+    margin: 15px auto;
+}
+
+/* Music */
+
+.music-card {
+    background: #f1e5ff;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 25px;
+    max-width: 450px;
+}
+
+/* Scrapbook */
+
+.scrapbook {
+    background: #fffaf0;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.polaroid {
+    background: white;
+    padding: 12px 12px 20px;
+    box-shadow: 0 5px 15px #e7d5e2;
+    transform: rotate(-2deg);
+    transition: 0.3s;
+}
+
+.polaroid:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.polaroid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.polaroid p {
+    margin-top: 12px;
+    font-family: 'Pacifico', cursive;
+    font-size: 0.9rem;
+    color: #c18db7;
+}
+
+
+/* Birthday Letter */
+
+.letter-section {
+    background: #f7edff;
+}
+
+.envelope {
+    background: #f4d5e9;
+    max-width: 350px;
+    margin: 30px auto;
+    padding: 35px 20px;
+    border-radius: 20px;
+    border: 2px dashed #d6a6d9;
+}
+
+.envelope-front span {
+    display: block;
+    font-size: 4rem;
+    margin: 15px;
+}
+
+.letter-content {
+    background: #fffdf8;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 5px 20px #e5d1e5;
+    border: 2px dashed #e8b9d9;
+}
+
+.letter-content h3 {
+    color: #d18fbd;
+    margin-bottom: 20px;
+}
+
+.letter-content p {
+    margin-bottom: 15px;
+}
+
+.signature {
+    font-family: 'Pacifico', cursive;
+    color: #c18db7;
+}
+
+/* Birthday Finale */
+
+.finale {
+    background: #fff0f7;
+}
+
+.cake {
+    font-size: 6rem;
+    margin: 20px;
+    animation: bounce 2s infinite;
+}
+
+#wishMessage {
+    margin: 20px auto;
+    color: #c18db7;
+    font-weight: 700;
+}
+
+/* Floating decorations */
+
+.floating-hearts {
+    position: fixed;
+    top: 10px;
+    right: 15px;
+    color: #e8b9d9;
+    font-size: 1.5rem;
+    z-index: 10;
+    pointer-events: none;
+}
+
+/* Animations */
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Footer */
+
+footer {
+    padding: 30px;
+    background: #f2e6ff;
+    color: #b58bb4;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .polaroid img {
+        height: 160px;
+    }
+
+    .letter-content {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .polaroid img {
+        height: 250px;
+    }
+}
+
+/* Birthday opening animation */
+
+.welcome {
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.welcome.opening {
+    opacity: 0;
+    transform: scale(1.08);
+    pointer-events: none;
+}
+
+#mainContent {
+    animation: scrapbookReveal 1.2s ease;
+}
+
+@keyframes scrapbookReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Cute scrapbook decorations */
+
+.scrapbook {
+    position: relative;
+}
+
+.polaroid {
+    position: relative;
+    border: 1px solid #eeeeee;
+    border-radius: 4px;
+}
+
+.polaroid::after {
+    content: "♡";
+    position: absolute;
+    top: -15px;
+    right: 10px;
+    color: #D98FA5;
+    font-size: 24px;
+}
+/* Birthday opening animation */
+
+.welcome {
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.welcome.opening {
+    opacity: 0;
+    transform: scale(1.08);
+    pointer-events: none;
+}
+
+#mainContent {
+    animation: scrapbookReveal 1.2s ease;
+}
+
+@keyframes scrapbookReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Cute scrapbook decorations */
+
+.scrapbook {
+    position: relative;
+}
+
+.polaroid {
+    position: relative;
+    border: 1px solid #eeeeee;
+    border-radius: 4px;
+}
+
+.polaroid::after {
+    content: "♡";
+    position: absolute;
+    top: -15px;
+    right: 10px;
+    color: #D98FA5;
+    font-size: 24px;
+}
+
+/* Birthday wish celebration */
+
+.wish-celebration {
+    animation: wishPop 0.8s ease;
+    color: #c18db7;
+}
+
+@keyframes wishPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    70% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Floating birthday hearts */
+
+.celebration-heart {
+    position: fixed;
+    bottom: -40px;
+    font-size: 25px;
+    pointer-events: none;
+    z-index: 1000;
+    animation: heartFloat 4s ease-in forwards;
+}
+
+@keyframes heartFloat {
+    0% {
+        opacity: 1;
+        transform: translateY(0) rotate(0deg);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-100vh) rotate(360deg);
+    }
+}
+
+/* Letter open and close */
+
+.letter-content {
+    transition: opacity 0.4s ease;
+}
